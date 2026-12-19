@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lingble is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Lingble provides a global e‑commerce platform and services that help brands expand into international markets. It offers brand strategy, market research, store setup, cross‑border shipping, customs support, multilingual customer care, and an AI strategist (Tsuro‑san) that analyses data and proposes next steps. The company operates with a team in 34 countries and a logistics network that ships to 170 destinations.
 
-**Areas:** Company
+**Areas:** Global e‑commerce · Brand strategy · Market research · Shipping logistics · Customer care · AI strategist · Cross‑border sales
 
 ## Lingble on APIs.io
 
@@ -86,29 +86,34 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/lingble)
+- [Website](https://www.lingble.com)
+- [Documentation](https://help.lingble.com/)
+- [Blog](https://www.lingble.com/ja/blog)
+- [Terms of service](https://www.lingble.com/en/terms-and-conditions)
+- [Privacy policy](https://www.lingble.com/en/privacy-policy)
+- [GitHub](https://github.com/lingble)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-06
+**Kin Score 12.4** — emerging · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -132,7 +137,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lingble/](https://apis.io/providers/lingble/).
 
